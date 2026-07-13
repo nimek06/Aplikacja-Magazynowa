@@ -1,0 +1,13 @@
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/Main.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/dao/MagazynDAO.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/db/DatabaseConnection.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/KontrahenciFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/ListaDokumentowFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/LogiSystemoweFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/LoginFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/MainFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/NowyDokumentFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/gui/ZarzadzanieUzytkownikamiFrame.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/model/KoszykPozycja.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/model/Produkt.java
+/Users/mac/Desktop/bazy_danych/aplikacja-magazyn/src/main/java/com/model/Uzytkownik.java
